@@ -1,0 +1,58 @@
+# Udly Engineers -> Udly Technologies Permanent 301 Migration (Netlify _redirects)
+
+# Core & Service Pages
+/about.html                                  https://udlytechnologies.com/about/                                                  301!
+/client.html                                 https://udlytechnologies.com/clients/                                                301!
+/contact.html                                https://udlytechnologies.com/contact/                                                301!
+/blog.html                                   https://udlytechnologies.com/blog/                                                   301!
+/whatweoffer.html                            https://udlytechnologies.com/services/                                               301!
+/filter-media-spare-part.html                https://udlytechnologies.com/services/filter-media-spare-parts/                      301!
+
+# Product Hubs & Consolidated Doorway Pages
+/coolant_filtration_system.html              https://udlytechnologies.com/products/                                               301!
+/product_sitemap.html                        https://udlytechnologies.com/products/                                               301!
+/centralised-filtration-system.html          https://udlytechnologies.com/products/centralised-coolant-filtration-system/         301!
+/centralise_coolant_filtration_system.html   https://udlytechnologies.com/products/centralised-coolant-filtration-system/         301!
+/cyclone-filteration-system.html             https://udlytechnologies.com/products/cyclone-filtration-system/                     301!
+/cyclone_coolant_filtration_system.html      https://udlytechnologies.com/products/cyclone-filtration-system/                     301!
+/cyclone_filter.html                         https://udlytechnologies.com/products/cyclone-filtration-system/                     301!
+/paper-band.html                             https://udlytechnologies.com/products/paper-band-filter/                             301!
+/paper_band_coolant_filtration_system.html   https://udlytechnologies.com/products/paper-band-filter/                             301!
+/paper_band_cum_magnetic_separator.html      https://udlytechnologies.com/products/paper-band-magnetic-separator/                 301!
+/compact_band_filter.html                    https://udlytechnologies.com/products/compact-band-filter/                           301!
+/compact_band_coolant_filter.html            https://udlytechnologies.com/products/compact-band-filter/                           301!
+/magnetic_separator.html                     https://udlytechnologies.com/products/magnetic-separator/                            301!
+/magnetic_coolant_filter.html                https://udlytechnologies.com/products/magnetic-separator/                            301!
+/magnetic_coolant_filtration_system.html     https://udlytechnologies.com/products/magnetic-separator/                            301!
+/rare_earth_magnetic_separator.html          https://udlytechnologies.com/products/rare-earth-magnetic-separator/                 301!
+/rare_earth_magnetic_coolant_filter.html     https://udlytechnologies.com/products/rare-earth-magnetic-separator/                 301!
+/smart-mag.html                              https://udlytechnologies.com/products/rare-earth-magnetic-separator/                 301!
+/sludge-master.html                          https://udlytechnologies.com/products/sludge-master/                                 301!
+/oil-skimmer.html                            https://udlytechnologies.com/products/oil-skimmer/                                   301!
+/disc-filter.html                            https://udlytechnologies.com/products/disc-filter/                                   301!
+/rotary-self-cleaning-filter.html            https://udlytechnologies.com/products/rotary-self-cleaning-filter/                   301!
+/filter-for-honing-machine.html              https://udlytechnologies.com/products/honing-machine-filtration-system/              301!
+/fume-and-dust-cleaner.html                  https://udlytechnologies.com/products/fume-and-dust-collector/                       301!
+/filter-housing.html                         https://udlytechnologies.com/products/filter-housing/                                301!
+/bag_filter-housing.html                     https://udlytechnologies.com/products/filter-housing/bag-filter-housing/             301!
+/duplex_filter-housing.html                  https://udlytechnologies.com/products/filter-housing/duplex-filter-housing/          301!
+/s_s_filter-housing.html                     https://udlytechnologies.com/products/filter-housing/stainless-steel-filter-housing/ 301!
+
+# Industry / Application Pages
+/automotive-industry.html                    https://udlytechnologies.com/industries/automotive/                                  301!
+/bearing-industry.html                       https://udlytechnologies.com/industries/bearing-manufacturing/                       301!
+/steel-industry.html                         https://udlytechnologies.com/industries/steel-industry/                              301!
+/aluminum_manufacturing.html                 https://udlytechnologies.com/industries/aluminum-manufacturing/                      301!
+/bright_bar_industry.html                    https://udlytechnologies.com/industries/bright-bar-industry/                         301!
+/copper_brass_mfg.html                       https://udlytechnologies.com/industries/copper-and-brass-manufacturing/              301!
+/chemical-industry.html                      https://udlytechnologies.com/industries/chemical-industry/                           301!
+/cleaning-industry.html                      https://udlytechnologies.com/industries/industrial-cleaning/                         301!
+/water_treatment.html                        https://udlytechnologies.com/industries/water-treatment/                             301!
+/grinding_coolan_filtration_system.html      https://udlytechnologies.com/industries/grinding-machining/                          301!
+
+# Domain-Level Catch-All Redirects (must remain below specific page rules)
+http://udlyengineers.com/*                   https://udlytechnologies.com/:splat                                                  301!
+https://udlyengineers.com/*                  https://udlytechnologies.com/:splat                                                  301!
+http://www.udlyengineers.com/*               https://udlytechnologies.com/:splat                                                  301!
+https://www.udlyengineers.com/*              https://udlytechnologies.com/:splat                                                  301!
+https://www.udlytechnologies.com/*           https://udlytechnologies.com/:splat                                                  301!

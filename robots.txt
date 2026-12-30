@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /Admin/
+Disallow: /admin/
+Disallow: /cgi-bin/
+
+Sitemap: https://udlytechnologies.com/sitemap.xml
